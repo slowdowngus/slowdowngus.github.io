@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Call-Back Kit · Slow Down, Gus</title>
+<title>The Call-Back Kit · Slow Down, Gus</title><meta property="og:type" content="website"><meta property="og:title" content="The Call-Back Kit · Slow Down, Gus"><meta property="og:description" content="Large-print scripts to end fake bank, grandchild, Medicare and IRS calls. For adults 55+ and their families."><meta property="og:url" content="https://slowdowngus.github.io/"><meta property="og:image" content="https://slowdowngus.github.io/img/kit_cover.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A large-print, printable kit with the exact words to end fake bank calls, 'grandchild in trouble' calls and Medicare or IRS threats. $27, instant download.">
 <link rel="icon" href="img/mark.svg">
 <link rel="stylesheet" href="fonts.css">
@@ -157,11 +157,11 @@ footer a{color:var(--soft)}
   <h1>When a scammer calls, you won't have to guess. <em>Read the card. Hang up.</em></h1>
   <p class="lead">A printable, large-print kit with the exact words to end fake bank calls, &ldquo;grandchild in trouble&rdquo; calls, and Medicare or IRS threats &mdash; built for adults 55+ and the families who love them.</p>
   <p style="margin:0 0 18px;font-size:19px">The average reported scam loss for adults 60+ was <b>$38,500</b> (FBI IC3, 2025 report). This kit is <b>$27 &mdash; paid once, yours forever.</b></p>
-  <a class="btn" href="#kit" data-buy="kit">Get the Call-Back Kit — $27<small>One-time payment · Instant download · 30-day no-questions refund · Encrypted Stripe checkout</small></a>
+  <a class="btn" href="https://payhip.com/b/GPXET" data-buy="kit">Get the Call-Back Kit — $27<small>One-time payment · Instant download · 30-day no-questions refund · Secure checkout</small></a>
   <ul class="trust">
    <li>18 large-print pages · read on screen or print at home</li>
    <li>No apps · no subscription · 30-day money-back guarantee</li>
-   <li>Secure checkout by Stripe: card, Apple Pay or Google Pay</li>
+   <li>Secure checkout by Payhip and Stripe</li>
   </ul>
  </div>
  <figure class="polaroid"><img src="img/gusC.jpg" alt="Gus on his front porch"><p>Gus, from the YouTube channel <i>Slow Down, Gus</i></p></figure>
@@ -228,7 +228,7 @@ footer a{color:var(--soft)}
   <h3>The Family Safe-Word Pack</h3>
   <p style="margin:0">A ready-to-send letter for your grandkids, a 10-minute family meeting, a quick practice drill and 6 cut-out safe-word cards, one for each person in the family.</p>
   <img src="img/bump_cards.png" alt="Family safe-word wallet cards">
-  <p style="margin:16px 0 0"><a class="btn" style="width:100%;box-sizing:border-box;font-size:18px" href="#kit" data-buy="kitpack">Kit + Family Pack — $42<small>One payment · both downloads</small></a></p>
+  <p style="margin:16px 0 0"><a class="btn" style="width:100%;box-sizing:border-box;font-size:18px" href="https://payhip.com/b/bKXnm" data-buy="kitpack">Kit + Family Pack — $42<small>One payment · both downloads</small></a></p>
  </aside>
 </div></section>
 
@@ -282,7 +282,7 @@ footer a{color:var(--soft)}
 
 <section class="final"><div class="narrow">
  <h2>Decide what you'll say before the phone rings.</h2>
- <a class="btn" href="#kit" data-buy="kit">Get the Call-Back Kit — $27<small>Instant download</small></a>
+ <a class="btn" href="https://payhip.com/b/GPXET" data-buy="kit">Get the Call-Back Kit — $27<small>Instant download</small></a>
  <p class="fine">One-time payment · large-print PDF · 30-day money-back guarantee</p>
  <div class="free">
   <img src="img/free_fridge_card.png" alt="The free Fridge Card">
@@ -290,7 +290,7 @@ footer a{color:var(--soft)}
    <h3>Not ready today? Take the free Fridge Card.</h3>
    <p style="margin:0">One printable page with the 3 Rules, the phrases that mean &ldquo;hang up now,&rdquo; and the official U.S. reporting numbers. Free to print, right now.</p>
    <p style="margin:14px 0 0"><a class="btn" style="min-height:52px;font-size:18px;padding:12px 22px;background:var(--ink);box-shadow:0 4px 0 #000" href="free/">Get the free Fridge Card</a></p>
-   <p class="fine" style="color:var(--soft);margin:8px 0 0">Free printable PDF. No email needed.</p>
+   <p class="fine" style="color:var(--soft);margin:8px 0 0">Free printable PDF · Enter your email for instant access.</p>
   </div>
  </div>
 </div></section>
@@ -302,11 +302,10 @@ footer a{color:var(--soft)}
  <p><a href="legal.html#privacy">Privacy Policy</a> · <a href="legal.html#terms">Terms</a> · <a href="legal.html#refunds">Refund Policy</a></p>
 </div></footer>
 
-<div class="sticky" id="stk"><a class="btn" href="#kit" data-buy="kit">Get the Kit — $27 · 30-Day Guarantee</a></div>
+<div class="sticky" id="stk"><a class="btn" href="https://payhip.com/b/GPXET" data-buy="kit">Get the Kit — $27 · 30-Day Guarantee</a></div>
 <script>
-/* Enlaces de pago de Stripe (Payment Links). Se rellenan cuando exista la cuenta «Slow Down Gus». */
 const BUY = { kit: "https://payhip.com/b/GPXET", kitpack: "https://payhip.com/b/bKXnm" };
-document.querySelectorAll("[data-buy]").forEach(a => { const u = BUY[a.dataset.buy]; if (u) a.href = u; else a.addEventListener("click", e => { e.preventDefault(); alert("Checkout opens very soon. Thank you for your patience!"); }); });
+document.querySelectorAll("[data-buy]").forEach(a => { const u = BUY[a.dataset.buy]; if (u) a.href = u; else a.addEventListener("click", e => { e.preventDefault(); ; }); });
 </script>
 <script>(function(){var b=document.querySelector('.btn[data-buy="kit"]'),t=document.getElementById("stk");if(!b||!t)return;function f(){t.classList.toggle("on",b.getBoundingClientRect().bottom<0)}addEventListener("scroll",f,{passive:true});f()})();</script>
 </body>
